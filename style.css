@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap');
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fdeff4; /* pink muda */
+  color: #5a3e36; /* coklat tua */
+}
+
+/* HEADER */
+header {
+  background-color: #fadadd; /* pink pastel */
+  padding: 20px 40px;
+  border-bottom: 4px solid #d6b39d;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border-radius: 0 0 15px 15px;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* ⬅️ rata kiri */
+  gap: 20px;
+}
+
+.foto-profil {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #d6b39d;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.foto-profil:hover {
+  transform: scale(1.05);
+}
+
+.judul-header h1 {
+  margin: 0;
+  font-size: 26px;
+  color: #5a3e36;
+}
+
+.judul-header p {
+  margin: 5px 0 0;
+  font-weight: 500;
+  color: #7b5546;
+}
+
+/* STRUKTUR UTAMA */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 70vh;
+  padding: 10px;
+}
+
+/* NAVIGASI */
+nav {
+  background-color: #d6b39d;
+  padding: 20px;
+  width: 20%;
+  min-width: 180px;
+  border-radius: 15px;
+  margin: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  margin: 12px 0;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  display: block;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #e8c8b0;
+  color: #5a3e36;
+}
+
+/* SECTION */
+section {
+  flex: 1;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 15px;
+  margin: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+section h2 {
+  color: #b17079;
+  border-bottom: 2px solid #fadadd;
+  padding-bottom: 6px;
+  margin-top: 0;
+}
+
+/* ASIDE */
+aside {
+  width: 20%;
+  min-width: 150px;
+  background-color: #fadadd;
+  padding: 15px 20px;
+  border-radius: 15px;
+  margin: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+aside h3 {
+  color: #5a3e36;
+  border-bottom: 2px solid #d6b39d;
+  padding-bottom: 5px;
+}
+
+/* FOOTER */
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #d6b39d;
+  color: white;
+  padding: 15px 25px;
+  border-top: 4px solid #b58c71;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+  border-radius: 15px 15px 0 0;
+}
+
+.footer-left, .footer-center, .footer-right {
+  flex: 1;
+  min-width: 220px;
+  text-align: center;
+  margin: 5px 0;
+}
+
+footer p {
+  margin: 3px 0;
+}
+
+/* ===================== */
+/*  TAMPILAN KONTEN     */
+/* ===================== */
+article {
+  display: none;
+}
+
+article:target {
+  display: block;
+}
+
+/* Biodata tampil default */
+body:not(:has(:target)) #biodata {
+  display: block;
+}
+
+/* ===================== */
+/*     RESPONSIVE        */
+/* ===================== */
+@media (max-width: 600px) {
+  main {
+    flex-direction: column;
+    padding: 0 10px;
+  }
+
+  nav, aside {
+    width: 100%;
+    margin: 8px 0;
+  }
+
+  section {
+    width: 100%;
+  }
+
+  .header-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  main {
+    flex-direction: column;
+  }
+
+  nav, aside {
+    width: 100%;
+  }
+
+  section {
+    width: 100%;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1200px) {
+  nav {
+    width: 25%;
+  }
+
+  section {
+    width: 75%;
+  }
+
+  aside {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1201px) {
+  nav {
+    width: 25%;
+  }
+
+  section {
+    width: 50%;
+  }
+
+  aside {
+    width: 25%;
+  }
+}
